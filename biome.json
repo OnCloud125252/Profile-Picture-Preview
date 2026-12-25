@@ -1,5 +1,8 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.2.0/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
+  "tailwind": {
+    "stylesheet": "./src/app/globals.css"
+  },
   "vcs": {
     "enabled": false,
     "clientKind": "git",
@@ -7,7 +10,7 @@
   },
   "files": {
     "ignoreUnknown": false,
-    "includes": ["**", "!node_modules", "!.next", "!dist", "!build"]
+    "includes": ["**", "!node_modules", "!.next", "!dist", "!build", "!**/*.md"]
   },
   "formatter": {
     "formatWithErrors": false,
@@ -21,7 +24,7 @@
   "linter": {
     "enabled": true,
     "rules": {
-      "recommended": true,
+      "preset": "recommended",
       "suspicious": {
         "noEmptyBlockStatements": "warn",
         "noExplicitAny": "info",
