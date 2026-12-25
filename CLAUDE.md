@@ -3,7 +3,7 @@
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project Overview
-A Next.js 15.5.2 application that allows users to upload profile pictures and preview how they appear across different social media platforms (Discord, Facebook, GitHub, Instagram, LinkedIn, Slack, Twitter, WhatsApp).
+A Next.js 16 application that allows users to upload profile pictures and preview how they appear across different social media platforms (Discord, Facebook, GitHub, Instagram, LinkedIn, Slack, Twitter, WhatsApp).
 
 ## Development Commands
 
@@ -15,7 +15,7 @@ bun install
 bun dev
 
 # Build for production with Turbopack
-bun build
+bun run build
 
 # Start production server
 bun start
